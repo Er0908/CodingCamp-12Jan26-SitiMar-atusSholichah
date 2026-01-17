@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Profile - Mini Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <header>
+    <div class="user-info">
+        <img src="https://photos.app.goo.gl/HKpMfU1fhfD6kC4A7.jpg" alt="Foto Siti" class="profile-pic">
+        <span class="user-name">Siti Mar'atus Sholichah</span>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#Our Profile">Our Profile</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#message">Message Us</a>
+    </nav>
+</header>
+
+<main>
+    <section id="home" class="hero">
+        <h1 id="welcomeTitle">Hi Guest, Welcome To My Website</h1>
+        <p>Ini adalah website latihan pertamaku</p>
+        <div class="banner-placeholder">Banner Image/Slider</div>
+    </section>
+
+    <section id="profile" class="about-section">
+    <div class="container">
+        <h2>About Me</h2>
+        
+        <p>Halo! Saya <strong>Siti Mar'atus Sholichah</strong>, seorang pelajar SMA yang bersemangat dalam dunia teknologi. Saya adalah tipe orang yang sangat <strong>suka belajar hal-hal baru</strong> untuk terus mengembangkan diri.</p>
+        
+        <p>Selain fokus belajar pemrograman (ngoding), saya juga memiliki sisi kreatif. <strong>Hobi saya menggambar, mewarnai</strong>, dan bereksperimen dengan kode-kode baru. Bagi saya, ngoding dan menggambar adalah cara terbaik untuk mengekspresikan ide-ide saya.</p>
+        
+        <div class="hobby-tags">
+            <span>🎨 Menggambar</span>
+            <span>🖍 Mewarnai</span>
+            <span>💻 Ngoding</span>
+        </div>
+    </div>
+</section>
+
+    <section id="portfolio" style="padding: 40px 0; text-align: center; border-bottom: 1px solid #ccc;">
+        <h2>Portfolio</h2>
+        <p>Project kami akan tampil di sini.</p>
+    </section>
+
+    <section id="message" class="message-section">
+        <h2>Message Us</h2>
+        <div class="flex-container">
+            ...
+        </div>
+    </section>
+</main>
+ 
+
+    <main>
+       <section id="home" class="hero">
+    <h1 id="welcomeTitle">Hi Guest, Welcome To My Website</h1>
+    <p style="color: #666; margin: 15px 0;">Junior Software Engineer | Tech Enthusiast</p>
+    <a href="link-cv-kamu.pdf" target="_blank" class="cta-button">Download My CV</a>
+</section>
+
+        <section id="education" class="headquarters">
+    <h2>My Education Journey</h2>
+    <div class="hq-container">
+        
+        <div class="hq-item">
+            <div class="circle">
+                <img src="https://share.google/clxPh4iVCTspYHbpR.jpg" alt="Foto SD" class="school-img">
+            </div>
+            <p><strong>TK</strong></p>
+            <p style="font-size: 0.8em; color: #666;">SDN BRINGIN</p>
+        </div>
+
+        <div class="hq-item">
+            <div class="circle">
+                <img src="https://share.google/uDzqu0BiBQcfZTt0m.jpg" alt="Foto SMP" class="school-img">
+            </div>
+            <p><strong>SMP</strong></p>
+            <p style="font-size: 0.8em; color: #666;">SMPN 2 PARE</p>
+        </div>
+
+        <div class="hq-item">
+            <div class="circle">
+                <img src="https://share.google/uDzqu0BiBQcfZTt0m.jpg" alt="Foto SMA" class="school-img">
+            </div>
+            <p><strong>SMA</strong></p>
+            <p style="font-size: 0.8em; color: #666;">SMAN 2 PARE</p>
+        </div>
+
+    </div>
+</section>
+
+        <section class="message-section">
+            <h2>Message Us</h2>
+            <div class="flex-container">
+                <form id="messageForm">
+                    <div class="input-group">
+                        <label>Nama:</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Tanggal Lahir:</label>
+                        <input type="date" id="dob" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Jenis Kelamin:</label>
+                        <div class="radio-group">
+                            <input type="radio" name="gender" value="Laki-laki" checked> Laki-laki
+                            <input type="radio" name="gender" value="Perempuan"> Perempuan
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <label>Pesan:</label>
+                        <textarea id="message" rows="4" required></textarea>
+                    </div>
+                    <button type="submit">Submit</button>
+                </form>
+
+                <div class="result-box" id="resultBox">
+                    <p><strong>Current Time:</strong> <span id="currentTime"></span></p>
+                    <div id="displayData">
+                        <p><strong>Nama:</strong> -</p>
+                        <p><strong>Tanggal Lahir:</strong> -</p>
+                        <p><strong>Jenis Kelamin:</strong> -</p>
+                        <p><strong>Pesan:</strong> -</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Created by Siti Mar'atus Sholichah</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
